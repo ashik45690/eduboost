@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'calone';
+    src: url('../../client/src/assets/Materials/calone.woff');
+}
+
+@font-face {
+    font-family: 'kangger';
+    src: url('../../client/src/assets/Materials/kanggeregular-3l2by.woff');
+}
